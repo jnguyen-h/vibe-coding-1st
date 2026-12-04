@@ -1,10 +1,64 @@
 {
   "Home": {
     "title": "CRM cho đội sales",
-    "intro": "Dán chat Zalo, email hay ghi chú cuộc gọi vào, AI rút ra khách hàng, deal, lời hứa và bước tiếp theo. Bạn xem lại rồi mới lưu.",
-    "status": "Khung ứng dụng đã chạy. Các tính năng sẽ được thêm từng bước."
+    "status": "Khung ứng dụng đã chạy. Các tính năng sẽ được thêm từng bước.",
+    "welcome": "Chào mừng đến với {team}.",
+    "role": {
+      "owner": "Owner",
+      "member": "Nhân viên"
+    },
+    "teamLink": "Quản lý nhóm",
+    "logout": "Đăng xuất",
+    "notInvited": "Tài khoản này chưa được mời vào đội nào. Hãy nhờ owner gửi lời mời cho email của bạn."
   },
   "Language": {
     "label": "Ngôn ngữ"
+  },
+  "Auth": {
+    "email": "Email",
+    "password": "Mật khẩu (ít nhất 8 ký tự)",
+    "loginTitle": "Đăng nhập",
+    "loginButton": "Đăng nhập",
+    "firstTime": "Lần đầu dùng, chưa có đội?",
+    "signupLink": "Tạo tài khoản owner",
+    "signupTitle": "Tạo tài khoản owner",
+    "signupHelp": "Chỉ người đầu tiên tạo tài khoản mới thành owner của đội. Nhân viên hãy dùng link trong email lời mời, không cần tạo ở đây.",
+    "signupButton": "Tạo tài khoản",
+    "backToLogin": "Quay lại đăng nhập",
+    "setPasswordTitle": "Đặt mật khẩu",
+    "setPasswordHelp": "Bạn đã được mời vào đội. Hãy đặt mật khẩu để bắt đầu.",
+    "setPasswordButton": "Lưu mật khẩu",
+    "errors": {
+      "invalidLogin": "Email hoặc mật khẩu không đúng.",
+      "invalidEmail": "Email không hợp lệ.",
+      "shortPassword": "Mật khẩu cần ít nhất 8 ký tự.",
+      "signupFailed": "Không tạo được tài khoản. Email có thể đã được dùng.",
+      "failed": "Có lỗi xảy ra, hãy thử lại.",
+      "badLink": "Link không còn hiệu lực. Hãy nhờ owner gửi lại lời mời."
+    },
+    "notices": {
+      "checkEmail": "Hãy mở email và bấm vào link xác nhận để hoàn tất."
+    }
+  },
+  "Team": {
+    "title": "Nhóm",
+    "back": "← Trang chủ",
+    "members": "Thành viên",
+    "pending": "Lời mời đang chờ",
+    "inviteTitle": "Mời nhân viên",
+    "invitePlaceholder": "email@congty.vn",
+    "invite": "Gửi lời mời",
+    "invited": "Đã gửi lời mời qua email.",
+    "role": {
+      "owner": "Owner",
+      "member": "Nhân viên"
+    },
+    "errors": {
+      "forbidden": "Chỉ owner mới được mời.",
+      "invalidEmail": "Email không hợp lệ.",
+      "alreadyInvited": "Email này đã được mời rồi.",
+      "sendFailed": "Không gửi được lời mời. Email có thể đã có tài khoản.",
+      "failed": "Có lỗi xảy ra, hãy thử lại."
+    }
   }
 }

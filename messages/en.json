@@ -1,10 +1,64 @@
 {
   "Home": {
     "title": "CRM for sales teams",
-    "intro": "Paste a Zalo chat, email or call notes. AI pulls out the customer, deal, promises and next steps. You review before anything is saved.",
-    "status": "The app shell is running. Features will be added step by step."
+    "status": "The app shell is running. Features will be added step by step.",
+    "welcome": "Welcome to {team}.",
+    "role": {
+      "owner": "Owner",
+      "member": "Member"
+    },
+    "teamLink": "Manage team",
+    "logout": "Log out",
+    "notInvited": "This account has not been invited to a team. Ask the owner to send an invitation to your email."
   },
   "Language": {
     "label": "Language"
+  },
+  "Auth": {
+    "email": "Email",
+    "password": "Password (at least 8 characters)",
+    "loginTitle": "Log in",
+    "loginButton": "Log in",
+    "firstTime": "First time, no team yet?",
+    "signupLink": "Create the owner account",
+    "signupTitle": "Create the owner account",
+    "signupHelp": "Only the first person to sign up becomes the team owner. Team members should use the link in their invitation email instead.",
+    "signupButton": "Create account",
+    "backToLogin": "Back to log in",
+    "setPasswordTitle": "Set your password",
+    "setPasswordHelp": "You have been invited to the team. Set a password to get started.",
+    "setPasswordButton": "Save password",
+    "errors": {
+      "invalidLogin": "Wrong email or password.",
+      "invalidEmail": "Invalid email.",
+      "shortPassword": "Password must be at least 8 characters.",
+      "signupFailed": "Could not create the account. The email may already be in use.",
+      "failed": "Something went wrong, please try again.",
+      "badLink": "This link has expired. Ask the owner to send a new invitation."
+    },
+    "notices": {
+      "checkEmail": "Open your email and click the confirmation link to finish."
+    }
+  },
+  "Team": {
+    "title": "Team",
+    "back": "← Home",
+    "members": "Members",
+    "pending": "Pending invitations",
+    "inviteTitle": "Invite a teammate",
+    "invitePlaceholder": "name@company.com",
+    "invite": "Send invitation",
+    "invited": "Invitation sent by email.",
+    "role": {
+      "owner": "Owner",
+      "member": "Member"
+    },
+    "errors": {
+      "forbidden": "Only the owner can invite.",
+      "invalidEmail": "Invalid email.",
+      "alreadyInvited": "This email has already been invited.",
+      "sendFailed": "Could not send the invitation. The email may already have an account.",
+      "failed": "Something went wrong, please try again."
+    }
   }
 }
