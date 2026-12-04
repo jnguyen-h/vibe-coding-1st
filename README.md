@@ -27,7 +27,7 @@ Trên Railway, đặt các biến này trong mục **Variables** của service. 
 
 ## Cài đặt Supabase (làm một lần)
 
-1. **Chạy file SQL:** vào Supabase → *SQL Editor* → *New query* → dán toàn bộ nội dung `supabase/migrations/0001_team_and_members.sql` → *Run*. File này tạo bảng đội, thành viên, lời mời và các quy tắc quyền xem.
+1. **Chạy file SQL:** mở file `supabase/migrations/0001_team_and_members.sql` (trên GitHub bấm *Copy raw file*), rồi vào Supabase → *SQL Editor* → *New query* → dán **nội dung** file (không phải tên file) → *Run*. Dòng đầu tiên trong ô phải là `-- Bước 1: đội, thành viên...`. File này tạo bảng đội, thành viên, lời mời và các quy tắc quyền xem.
 2. **Lấy khóa:** Project Settings → *API*. Chép *Project URL*, khóa *anon public* và khóa *service_role* vào `.env.local` (trên máy) hoặc Variables của Railway.
 3. **Địa chỉ trang web:** Authentication → *URL Configuration* → đặt *Site URL* là địa chỉ app (`http://localhost:3000` khi chạy trên máy, địa chỉ Railway khi chạy thật).
 4. **Sửa mẫu email** (Authentication → *Email Templates*), để link trong email đưa người dùng về đúng app:
