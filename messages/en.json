@@ -1,0 +1,10 @@
+{
+  "Home": {
+    "title": "CRM for sales teams",
+    "intro": "Paste a Zalo chat, email or call notes. AI pulls out the customer, deal, promises and next steps. You review before anything is saved.",
+    "status": "The app shell is running. Features will be added step by step."
+  },
+  "Language": {
+    "label": "Language"
+  }
+}

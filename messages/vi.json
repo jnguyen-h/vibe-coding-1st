@@ -1,0 +1,10 @@
+{
+  "Home": {
+    "title": "CRM cho đội sales",
+    "intro": "Dán chat Zalo, email hay ghi chú cuộc gọi vào, AI rút ra khách hàng, deal, lời hứa và bước tiếp theo. Bạn xem lại rồi mới lưu.",
+    "status": "Khung ứng dụng đã chạy. Các tính năng sẽ được thêm từng bước."
+  },
+  "Language": {
+    "label": "Ngôn ngữ"
+  }
+}
